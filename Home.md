@@ -5,10 +5,13 @@
 <heading>**How to tell me about bugs**</headings>
 
 <subheading> Well,there are two ways </subheading>
-<body>1. Go under the issue tab and then click on bug report</body>
+<body>
 
-<body>2. Tell me and I will try to fix it (The method of communication is still not clear yet)</body>
+*Go under the issue tab and then click on bug report 
 
+*Tell me and I will try to fix it (The method of communication is still not clear yet)</body>
+
+ 
 
 
 
