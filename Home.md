@@ -7,9 +7,9 @@
 <subheading> Well,there are two ways </subheading>
 <body>
 
-*Go under the issue tab and then click on bug report 
+1.Go under the issue tab and then click on bug report 
 
-*Tell me and I will try to fix it (The method of communication is still not clear yet)</body>
+2.Tell me and I will try to fix it (The method of communication is still not clear yet)</body>
 
  
 
